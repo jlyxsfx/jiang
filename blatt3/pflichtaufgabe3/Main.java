@@ -1,5 +1,4 @@
 public class Main {
-
     static String reverse(String s) {
         if (s == null) {
             return null;
