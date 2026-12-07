@@ -21,14 +21,14 @@ public class Main {
         return ergebnis;
     }
 
-    static void printResult(String s) {
+    void printResult(String s) {
         IO.println("Eingabe:   " + s);
         IO.println("reverse:   " + reverse(s));
         IO.println("reverseIt: " + reverseIt(s));
         IO.println();
     }
 
-    public static void main(String[] args) {
+    void main(String[] args) {
         printResult("hello");
         printResult("a");
         printResult("");
