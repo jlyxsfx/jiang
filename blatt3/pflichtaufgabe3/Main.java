@@ -28,7 +28,7 @@ public class Main {
         IO.println();
     }
 
-    void main(String[] args) {
+    void main() {
         printResult("hello");
         printResult("a");
         printResult("");
