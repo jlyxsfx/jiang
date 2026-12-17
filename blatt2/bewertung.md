@@ -8,8 +8,8 @@
 ## Aufgabe 3 (8/8P)
 ### Kommentare
 
-## Aufgabe 4 (4/6P)
-### C0 Test leider unvollständig, da Zeile 5 mit numbers==null nicht erreicht wird.
+## Aufgabe 4 (6/6P)
+### 
 
 
 ## Zusammenfassung
@@ -18,5 +18,5 @@
 | Aufg. 1    |         2        |          3         |
 | Aufg. 2    |         3        |          3         |
 | Aufg. 3    |         8        |          8         |
-| Aufg. 4    |         4        |          6         |
-| Insgesamt  |        17        |         20         |
+| Aufg. 4    |         6        |          6         |
+| Insgesamt  |        19        |         20         |
