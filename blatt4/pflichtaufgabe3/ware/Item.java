@@ -1,7 +1,6 @@
 package ware;
 
 public class Item{
-    //Attribute der Klasse Item
     private String name;
     private int anzahl;
     private double preis;
