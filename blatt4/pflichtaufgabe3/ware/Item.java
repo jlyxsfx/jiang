@@ -27,12 +27,10 @@ public class Item{
     }
     
     //Andere Methoden
-    //Gibt den Gesamtpreis in Euro zurück.
     public double getGesamtPreis(){
         return anzahl * preis;
     }
     
-    //Erlaubt IO.println(item)
     public String toString(){
         return anzahl + "x " + name + ", Gesamtpreis: " + String.format("%.2f", getGesamtPreis()) + " Euro";
     }
